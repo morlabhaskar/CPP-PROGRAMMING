@@ -73,4 +73,9 @@ MinGW Makefiles
 
  ./MyApp.exe  
 
+
+
+Root path :
+ cmake -S . -B build-static -G "MinGW Makefiles" -DBUILD_SHARED_LIBS=OFF
+
  -----------------------------------------------------------------------------
