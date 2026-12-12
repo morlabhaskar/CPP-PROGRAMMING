@@ -1,0 +1,52 @@
+PS C:\Users\morla\OneDrive\Desktop\CPP\BUILD_SYSTEM> Remove-Item -Recurse -Force build-static -ErrorAction SilentlyContinue
+PS C:\Users\morla\OneDrive\Desktop\CPP\BUILD_SYSTEM> .\build.cmd                                                           
+==========================================
+      CAMERA DIAGNOSTICS BUILD SYSTEM
+==========================================
+
+Build Type: static
+
+[1/2] CMake Configuration...
+-- The CXX compiler identification is GNU 6.3.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: C:/MinGW/bin/c++.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+-- Looking for pthread_create in pthreads
+-- Looking for pthread_create in pthreads - not found
+-- Looking for pthread_create in pthread
+-- Looking for pthread_create in pthread - not found
+-- Check if compiler accepts -pthread
+-- Check if compiler accepts -pthread - no
+-- Found Threads: TRUE
+-- Configuring done (4.7s)
+-- Generating done (0.1s)
+-- Build files have been written to: C:/Users/morla/OneDrive/Desktop/CPP/BUILD_SYSTEM/build-static
+
+[2/2] Compiling and Linking...
+[ 20%] Building CXX object CMakeFiles/camera_core.dir/src/logger.cpp.obj
+[ 40%] Building CXX object CMakeFiles/camera_core.dir/src/device_monitor.cpp.obj
+[ 60%] Linking CXX static library libcamera_core.a
+[ 60%] Built target camera_core
+[ 80%] Building CXX object CMakeFiles/CameraApp.dir/src/main.cpp.obj
+[100%] Linking CXX executable CameraApp.exe
+[100%] Built target CameraApp
+
+==========================================
+         BUILD SUCCESSFUL
+==========================================
+Output: build-static
+PS C:\Users\morla\OneDrive\Desktop\CPP\BUILD_SYSTEM> cd .\build-static\                                                    
+PS C:\Users\morla\OneDrive\Desktop\CPP\BUILD_SYSTEM\build-static> .\CameraApp.exe                                            
+[INFO] Starting Camera Manager Simulation
+[INFO] Camera Diagnostic Monitor Initialized
+[INFO] Front Camera Temperature : Operating Normally
+[WARNING] Rear Camera Temperature : Temperature/Value Warning
+[ERROR] Serializer Temperature : Critical Fault Detected
+[INFO] Deserializer Temperature : Operating Normally
+[WARNING] Camera Power Supply : Temperature/Value Warning
+[INFO] Camera Diagnostic Monitoring Completed
+PS C:\Users\morla\OneDrive\Desktop\CPP\BUILD_SYSTEM\build-static> 
