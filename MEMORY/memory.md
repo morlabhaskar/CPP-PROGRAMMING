@@ -2,20 +2,20 @@
 
    1. #### Volatile Memory :
       * Volatile memory requires continuous power to retain stored data. When power is OFF, data is lost.
-      Examples:
-      • RAM(Random Access Memory): Temporary memory used to store currently running programs and data.
-      • SRAM(Static RAM): Fast memory that does not need refreshing; commonly used in cache.
-      • DRAM(Dynamic RAM): Memory that needs continuous refreshing to retain data; commonly used as main RAM.
-      • Cache memory: Small, high-speed memory that stores frequently accessed data for faster CPU access.
+      * **Examples :**
+         * RAM(Random Access Memory): Temporary memory used to store currently running programs and data.
+         * SRAM(Static RAM): Fast memory that does not need refreshing; commonly used in cache.
+         * DRAM(Dynamic RAM): Memory that needs continuous refreshing to retain data; commonly used as main RAM.
+         * Cache memory: Small, high-speed memory that stores frequently accessed data for faster CPU access.
 
    2. #### Non-Volatile Memory :
       * Non-volatile memory retains stored data even when power is OFF.
-      Examples:
-      • ROM (Read Only Memory): Stores permanent data and instructions, even when power is OFF.
-      • Flash Memory: Non-volatile memory that can be electrically erased and rewritten. Example: USB drive.
-      • EEPROM(Electrically Erasable Programmable Read-Only Memory): Memory that can be electrically erased and rewritten byte by byte.
-      • SSD (Solid State Drive): Storage device that uses flash memory to store data.
-      • HDD (Hard Disk Drive): Storage device that uses magnetic disks to store data.
+      * **Examples :**
+         * ROM (Read Only Memory): Stores permanent data and instructions, even when power is OFF.
+         * Flash Memory: Non-volatile memory that can be electrically erased and rewritten. Example: USB drive.
+         * EEPROM(Electrically Erasable Programmable Read-Only Memory): Memory that can be electrically erased and rewritten byte by byte.
+         * SSD (Solid State Drive): Storage device that uses flash memory to store data.
+         * HDD (Hard Disk Drive): Storage device that uses magnetic disks to store data.
 
    3. #### Memory address	:
       * Unique address identifying a memory location.
