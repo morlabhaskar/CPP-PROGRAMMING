@@ -1,36 +1,39 @@
 1. Advanced Object-Oriented Programming
-- SOLID principles
 
+  1. Multiple inheritance
+    * Multiple inheritance means one derived class inherits from two or more base classes.
 
+  2. Virtual inheritance
+    * Virtual inheritance is used to prevent duplicate copies of a common base class in a diamond inheritance structure.
 
+  3. Runtime polymorphism
+    * Runtime polymorphism means the function that executes is determined at runtime based on the actual object type.
+    It is achieved using:
+      - Inheritance
+      - Virtual functions
+      - Base class pointers or references
 
+  5. Compile-time polymorphism
+    * Compile-time polymorphism means the compiler determines which function or implementation to use during compilation.
+    It is commonly achieved through:
+      - Function overloading
+      - Operator overloading
+      - Templates
 
+  6. Function overriding 
+    * A derived class provides its own implementation of a virtual function declared in the base class.
 
+  7. Function hiding
+    * A derived class declares a function with the same name as a base-class function. This can hide the base-class overloads, even if their parameter lists differ.
 
-
-
-
-
-
-
-
-
-
-
-- Multiple inheritance
-- Virtual inheritance
-- Abstract classes and interfaces
-- Runtime polymorphism
-- Compile-time polymorphism
-- Function overriding and hiding
-- Object slicing
-- Virtual destructors
-- Pure virtual functions
-- CRTP (Curiously Recurring Template Pattern)
-- Pimpl idiom
-- Dependency injection
-- Composition vs inheritance
-- Design by contract
+  8. Object slicing
+  1 Virtual destructors
+  1 Pure virtual functions
+  1 CRTP (Curiously Recurring Template Pattern)
+  1 Pimpl idiom
+  1 Dependency injection
+  1 Composition vs inheritance
+  1 Design by contract
 
 2. Advanced Memory Management
 - Stack and heap internals
