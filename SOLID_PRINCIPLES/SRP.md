@@ -18,15 +18,12 @@ class Camera {
         void startCamera() {
             cout << "Camera started\n";
         }
-
         void stopCamera() {
             cout << "Camera stopped\n";
         }
-
         void writeLog() {
             cout << "Writing camera log\n";
         }
-
         void reportDTC() {
             cout << "Reporting DTC\n";
         }
@@ -47,13 +44,6 @@ If the logging format or diagnostic protocol changes, you are forced to modify t
 
 Separate each responsibility into its own dedicated class so every class has a single focus.
 
-```mermaid
-graph TD
-    A[System Architecture] --> B[Camera: Hardware Control]
-    A --> C[Logger: System Logs]
-    A --> D[Diagnostics: DTC Reporting]
-```
-
 ```cpp
 #include <iostream>
 using namespace std;
@@ -64,12 +54,10 @@ class Camera {
         void startCamera() {
             cout << "Camera started\n";
         }
-
         void stopCamera() {
             cout << "Camera stopped\n";
         }
 };
-
 // 2. Handles only logging
 class Logger {
     public:
@@ -77,7 +65,6 @@ class Logger {
             cout << "Writing camera log\n";
         }
 };
-
 // 3. Handles only diagnostic reporting
 class Diagnostics {
     public:
