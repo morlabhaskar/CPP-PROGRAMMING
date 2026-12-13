@@ -416,6 +416,17 @@ program execution.
 Defines the byte order used to represent multi-byte data types in
 memory.
 
+### 5.20 Custom Deleters
+
+A custom deleter is a user-defined cleanup operation that tells a smart pointer how to release a resource.
+
+### 5.21 Copy elision
+
+Copy elision is a C++ compiler optimization that avoids unnecessary copying or moving of objects.
+It improves performance by constructing objects directly in their final destination.
+Copying large objects can consume unnecessary CPU time and memory bandwidth.
+Copy elision avoids certain unnecessary copies.
+
 ------------------------------------------------------------------------
 
 ## 6. Operating-System Memory
