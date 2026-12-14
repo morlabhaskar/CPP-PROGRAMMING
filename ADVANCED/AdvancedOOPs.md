@@ -263,30 +263,6 @@ int main() {
 4. `std::forward<T>(arg)` preserves the original argument category when calling `process()`.
 
 
-
-3. Advanced C++11/14/17/20 Features
-- auto and decltype
-- Lambda expressions
-- Variadic templates
-- Fold expressions
-- Template specialization
-- SFINAE
-- Concepts and constraints (C++20)
-- constexpr and consteval
-- if constexpr
-- Structured bindings
-- std::optional
-- std::variant
-- std::any
-- std::string_view
-- std::span
-- std::filesystem
-- std::invoke
-- std::function
-- std::bind
-- Ranges and views
-- Coroutines
-
 4. Advanced Multithreading and Concurrency
 - Thread lifecycle
 - Thread synchronization
@@ -311,21 +287,7 @@ int main() {
 - Memory ordering
 - Barriers and latches
 
-5. Advanced STL and Data Structures
-- Vector internals
-- Deque internals
-- List internals
-- Map and unordered_map internals
-- Set and unordered_set internals
-- Priority queues
-- Iterators and iterator invalidation
-- Custom comparators
-- Custom allocators
-- STL algorithm complexity
-- Custom containers
-- Intrusive containers
-- Circular buffers
-- Ring buffers
+
 
 6. Advanced Exception and Error Handling
 - Exception handling internals
@@ -361,23 +323,6 @@ int main() {
 - Perfect forwarding
 - Universal references
 
-8. Design Patterns Used in Real Projects
-- Singleton pattern
-- Factory pattern
-- Abstract factory pattern
-- Builder pattern
-- Observer pattern
-- Strategy pattern
-- Adapter pattern
-- Proxy pattern
-- Decorator pattern
-- Command pattern
-- State pattern
-- Dependency injection
-- Publisher-subscriber pattern
-- Producer-consumer pattern
-- Reactor pattern
-Practical example: A Camera Manager can use the Command pattern to process camera start, stop, reset, and configuration commands.
 
 9. Advanced File Handling and I/O
 - File streams internals

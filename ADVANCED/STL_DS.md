@@ -1,0 +1,61 @@
+1. Advanced STL and Data Structures
+- Vector internals
+- Deque internals
+- List internals
+- Map and unordered_map internals
+- Set and unordered_set internals
+- Priority queues
+- Iterators and iterator invalidation
+- Custom comparators
+- Custom allocators
+- STL algorithm complexity
+- Custom containers
+- Intrusive containers
+- Circular buffers
+- Ring buffers
+- Array internals (std::array)
+- String internals (std::string)
+- Forward lists (std::forward_list)
+- Multimap and multiset internals
+- Unordered multimap and unordered multiset
+- Stack and queue adaptors internals
+- Heap operations and heap algorithms
+- Binary search algorithms
+- Sorting algorithms internals
+- Stable and unstable sorting
+- Partitioning algorithms
+- Set operations and algorithms
+- Iterator categories and concepts
+- Reverse iterators
+- Move iterators
+- Stream iterators
+- Insertion iterators
+- Sentinel-based iteration
+- Lazy evaluation in ranges
+- Node handles
+- Extract and merge operations
+- Hash functions and collision resolution
+- Rehashing and load factor
+- Red-black trees
+- AVL trees
+- B-trees and B+ trees
+- Binary search trees
+- Tries and prefix trees
+- Graph data structures
+- Disjoint Set Union (Union-Find)
+- Segment trees
+- Fenwick trees (Binary Indexed Trees)
+- Skip lists
+- Bloom filters
+- Sparse data structures
+- Memory locality and cache-friendly containers
+- Small Buffer Optimization (SBO)
+- Structure of Arrays (SoA) and Array of Structures (AoS)
+- Container thread safety
+- Exception safety guarantees
+- Allocator-aware container design
+- Custom hash functions
+- Custom equality predicates
+- Heterogeneous lookup
+- Transparent comparators
+- Parallel STL algorithms
